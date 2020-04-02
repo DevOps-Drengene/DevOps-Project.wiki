@@ -13,7 +13,7 @@ Email and password of users are sensitive information.
 
 **Data leaking:**  
 A leak of data in the database by either:
-* Injections
+* Injections.
 * Unauthorized DB access by accessing production VM as an example.
 
 **Unauthorized access to user accounts:**  
