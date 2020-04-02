@@ -20,3 +20,6 @@ A leak of data in the database by either:
 Hacking into user accounts by scanning for users using a common password.
 
 Look at: https://owasp.org/www-project-top-ten/
+
+## To discuss
+* Is logging data an asset for us?
