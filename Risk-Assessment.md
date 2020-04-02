@@ -7,13 +7,12 @@ Email and password of users are sensitive information.
 
 ## Opportunities
 **Bringing down production VM:**  
-* By gaining SSH access to VM (compromise security)
-  - Get hold of authorized SSH key or root password.
-* By being infected by malicious third-party software (npm packages, etc.)
-* Denial of service attacks (massive amount of attacks on endpoint).
+* By gaining SSH access to VM (compromise security) by getting hold of authorized SSH key or root password.
+* Getting infected by malicious third-party software (npm packages, etc.)
+* Suffer from denial of service attacks, which are a massive amount of requests on an endpoint.
 
 **Data leaking:**  
-Leak of data in database by either:
+A leak of data in the database by either:
 * Injections
 * Unauthorized DB access by accessing production VM as an example.
 
