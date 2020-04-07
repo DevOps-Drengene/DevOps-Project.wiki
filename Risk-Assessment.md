@@ -1,9 +1,21 @@
 ## Assets
 **Production VM:**  
-Causes outages if brought down, which results in financial loses.
+Causes outages if brought down, which results in financial loses.  
+Financial loses:  
+- We, as a company, pay for a VM that we cannot use.
+- A service that our users pay for becomes unavailable.
 
 **User data:**  
 Email and password of users are sensitive information.
+
+**Various credentials for systems:**  
+SSH keys, logins to services (GitHub and DigitalOcean), etc.
+
+**Source code:**  
+The source code for our application.
+
+**Internal knowledge about application and systems within the team:**  
+Each employee holds valuable information about the application.
 
 ## Opportunities
 **Bringing down production VM:**  
@@ -18,6 +30,11 @@ A leak of data in the database by either:
 
 **Unauthorized access to user accounts:**  
 Hacking into user accounts by scanning for users using a common password.
+
+**Pushing source code:**  
+Examples:
+* Attackers
+* Internal employees 
 
 Look at: https://owasp.org/www-project-top-ten/
 
